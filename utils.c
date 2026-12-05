@@ -5,7 +5,7 @@
  | Disciplina: Teoria de Linguagens e Compiladores
  | Professor.: Luiz Eduardo da Silva
  | Aluno.....: Ygor Jianjulio Nassif
- | Data......: 04/12/2026
+ | Data......: 05/12/2026
  +-------------------------------------------------------------*/
 
 /* Rotinas auxiliares: tabela de simbolos, geracao de codigo MVS,
