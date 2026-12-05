@@ -1,0 +1,9 @@
+.vscode/
+simples_zip/
+lexico.c
+sintatico.c
+sintatico.h
+sintatico.output
+/simples
+/*.mvs
+entrega.zip
